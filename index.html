@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Legal Document Review Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h2>Upload Legal Document</h2>
+
+  <input type="file" id="fileInput" />
+  <button type="button"  onclick="uploadFile(event)">Analyze</button>
+
+  <p id="status"></p>
+
+  <h3>Extracted Text</h3>
+  <pre id="ocrText"></pre>
+
+  <h3>AI Analysis</h3>
+  <div id="analysis"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

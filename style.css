@@ -1,0 +1,103 @@
+/* ===== Base Reset ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  }
+  
+  /* ===== Page Layout ===== */
+  body {
+    background-color: #f4f6f8;
+    color: #333;
+    padding: 40px;
+    max-width: 1000px;
+    margin: auto;
+  }
+  
+  /* ===== Headings ===== */
+  h2 {
+    margin-bottom: 20px;
+    color: #1f3a5f;
+  }
+  
+  h3 {
+    margin-top: 30px;
+    margin-bottom: 10px;
+    color: #2c3e50;
+  }
+  
+  /* ===== File Input & Button ===== */
+  input[type="file"] {
+    display: block;
+    margin-bottom: 15px;
+  }
+  
+  button {
+    background-color: #1f3a5f;
+    color: #ffffff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  button:hover {
+    background-color: #16304d;
+  }
+  
+  /* ===== Status Text ===== */
+  #status {
+    margin-top: 15px;
+    font-style: italic;
+    color: #555;
+  }
+  
+  /* ===== OCR Text Box ===== */
+  #ocrText {
+    background-color: #ffffff;
+    border: 1px solid #dcdcdc;
+    padding: 15px;
+    max-height: 250px;
+    overflow-y: auto;
+    white-space: pre-wrap;
+    border-radius: 6px;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  
+  /* ===== AI Analysis Section ===== */
+  #analysis {
+    background-color: #ffffff;
+    border: 1px solid #dcdcdc;
+    padding: 15px;
+    border-radius: 6px;
+  }
+  
+  /* ===== Clause Cards ===== */
+  #analysis h4 {
+    color: #1f3a5f;
+    margin-top: 15px;
+  }
+  
+  #analysis p {
+    background-color: #f9fafb;
+    padding: 10px;
+    border-left: 4px solid #1f3a5f;
+    margin-top: 6px;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  
+  /* ===== Scrollbar (Optional polish) ===== */
+  #ocrText::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  #ocrText::-webkit-scrollbar-thumb {
+    background-color: #bbb;
+    border-radius: 10px;
+  }
+  

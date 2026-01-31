@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+npm-debug.log*
+# Tesseract / OCR trained data
+*.traineddata
+
+# Cache / generated files
+legal-doc-review-backend/**/traineddata/
+legal-doc-review-backend/**/tessdata/
+legal-doc-review-backend/**/uploads/
